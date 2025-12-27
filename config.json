@@ -1,0 +1,8 @@
+{
+  "data_file_train1": "data/spotify_album_genre_train.csv",
+  "data_file_validation1": "data/spotify_album_genre_validation.csv",
+  "data_file_test1": "data/spotify_album_genre_test.csv",
+  "data_file_train": "data/body_performance_train.csv",
+  "data_file_validation": "data/body_performance_validation.csv",
+  "data_file_test": "data/body_performance_test.csv"
+}
